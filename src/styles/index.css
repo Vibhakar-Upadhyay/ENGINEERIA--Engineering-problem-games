@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.light {
+  /* Bright Daylight Game Palette: Sky Ice Canvas + Royal Blue (#1474E0) + Gold (#FAC602) + Green (#53CE17) */
+  --lab-bg: #eef4fc;
+  --lab-surface: #ffffff;
+  --lab-panel: #e6effc;
+  --lab-border: #c5d7f2;
+  --lab-text: #18223d;
+  --lab-muted: #4b5d80;
+}
+
+.dark {
+  --lab-bg: #131c36;
+  --lab-surface: #1b2848;
+  --lab-panel: #25355c;
+  --lab-border: #384d7d;
+  --lab-text: #f8fafc;
+  --lab-muted: #a6b8d9;
+}
+
+html,
+body {
+  background-color: var(--lab-bg);
+  color: var(--lab-text);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+select,
+input,
+[role='button'] {
+  touch-action: manipulation;
+}
+
+@media (max-width: 767px) {
+  input[type='range'] {
+    min-height: 28px;
+    cursor: pointer;
+  }
+
+  input[type='range']::-webkit-slider-thumb {
+    width: 22px;
+    height: 22px;
+  }
+
+  input[type='range']::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* Tactile 3D beveled game buttons inspired by arcade UI */
+.game-btn-blue {
+  background-color: #1474e0;
+  color: #ffffff;
+  border-bottom: 4px solid #0b4fa1;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+.game-btn-blue:hover:not(:disabled) {
+  background-color: #1e84f5;
+}
+.game-btn-blue:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.game-btn-gold {
+  background-color: #fac602;
+  color: #18223d;
+  border-bottom: 4px solid #c49200;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+.game-btn-gold:hover:not(:disabled) {
+  background-color: #ffd426;
+}
+.game-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.game-btn-green {
+  background-color: #53ce17;
+  color: #ffffff;
+  border-bottom: 4px solid #359309;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+.game-btn-green:hover:not(:disabled) {
+  background-color: #60de22;
+}
+.game-btn-green:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+/* High-contrast text harmonization in bright daylight mode across all 51 game modules */
+.light .text-cyan-200,
+.light .text-cyan-300,
+.light .text-cyan-400 {
+  color: #1062c4 !important;
+}
+.light .text-amber-200,
+.light .text-amber-300,
+.light .text-amber-400 {
+  color: #a16207 !important;
+}
+.light .text-emerald-200,
+.light .text-emerald-300,
+.light .text-emerald-400 {
+  color: #2f8209 !important;
+}
+.light .text-rose-200,
+.light .text-rose-300,
+.light .text-rose-400 {
+  color: #c81e1e !important;
+}
+.light .text-purple-200,
+.light .text-purple-300 {
+  color: #5b21b6 !important;
+}
+.light .text-cyan-100,
+.light .text-emerald-100 {
+  color: #18223d !important;
+}
+.light .bg-lab-bg {
+  background-color: #f4f8ff;
+}
+
+/* Subtle engineering grid background */
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(20, 116, 224, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 116, 224, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+:focus-visible {
+  outline: 2px solid #1474e0;
+  outline-offset: 2px;
+}

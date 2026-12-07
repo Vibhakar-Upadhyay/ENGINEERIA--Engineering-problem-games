@@ -1,0 +1,16 @@
+{
+  "name": "ENGINEERIA — The Interactive Engineering Challenge Lab",
+  "short_name": "ENGINEERIA",
+  "description": "An interactive engineering laboratory featuring 51 playable simulations across Logic & Systems, Computer Science, Physics, Electrical & Math, and AI/ML.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef4fc",
+  "theme_color": "#1474e0",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

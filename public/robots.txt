@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /library
+Allow: /domain/
+Allow: /challenge/
+
+# Client-only local progress and configuration routes
+Disallow: /passport
+Disallow: /results/
+Disallow: /settings
+
+Sitemap: https://engineeria.app/sitemap.xml
